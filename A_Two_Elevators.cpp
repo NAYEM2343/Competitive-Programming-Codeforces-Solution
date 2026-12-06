@@ -2,21 +2,22 @@
 using namespace std;
 
 void solve() {
-    long long a,b,c;
-    cin>>a>>b>>c;
-    long long b1 = a-1;
-    long long b2 = abs(b-c)+c-1;
-    long long ans =0;
-    if(b1<=b2)
-    {
-        ans +=1;
-    }
-    else if(b1>=b2)
-    {
-        ans += 2;
-    }
-    cout<<ans<<endl;
+    long long a, b, c;
+    cin >> a >> b >> c;
 
+    long long b1 = abs(a - 1);
+    long long b2 = abs(b - c) + abs(c - 1);
+
+    long long ans;
+    if (b1 < b2) {
+        ans = 1;
+    } else if (b2 < b1) {
+        ans = 2;
+    } else {
+        ans = 3;
+    }
+
+    cout << ans << '\n';
 }
 
 int main() {
