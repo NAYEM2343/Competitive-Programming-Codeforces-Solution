@@ -10,7 +10,7 @@ void solve() {
     else
     {
         n-=2;
-        cout<<(n+x+1)/(x+1)<<endl;
+        cout<<1+(n+x-1)/x<<endl;
     }
 }
 
