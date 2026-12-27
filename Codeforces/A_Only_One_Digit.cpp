@@ -4,25 +4,17 @@ using namespace std;
 void solve() {
     int n;
     cin>>n;
-    int x = n%10;
-    int i=10;
-    int result =0;
-    if(n<=9)
+    if(n==0)
     {
-        cout<<x<<endl;
+        cout<<0<<endl;
         return;
     }
-    while(true){
-        int y = n/i;
-        i*=10;
-        if(y>0)
-        {
-            result = min(x,y);
-        }
-        else
-        {
-            break;
-        }
+    n= llabs(n);
+    int result =9;
+    while(n>0)
+    {
+        result = min(result,n%10);
+        n /= 10;
     }
     cout<<result<<endl;
 }
