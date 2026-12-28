@@ -23,7 +23,7 @@ void solve() {
         }
         else if(s[i]=='L')
         {
-            y-=1;
+            x-=1;
         }
         if(x==1 and y == 1)
         {
